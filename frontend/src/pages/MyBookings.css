@@ -1,0 +1,26 @@
+.bookings-container {
+    padding: 2rem 5%;
+    min-height: 60vh;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.bookings-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+.booking-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.booking-card h3 {
+    margin-top: 0;
+    color: orange;
+}
+.status {
+    color: green;
+    font-weight: bold;
+}

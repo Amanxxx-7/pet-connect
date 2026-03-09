@@ -1,0 +1,42 @@
+.booking-guide-section {
+    padding: 4rem 5%;
+    background-color: #fff;
+    text-align: center;
+}
+
+.booking-guide-section h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.booking-guide-section .subtitle {
+    color: #777;
+    margin-bottom: 3rem;
+}
+
+.booking-guide-section .container {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    text-align: left;
+}
+
+.guide-step {
+    max-width: 320px;
+}
+
+.step-icon {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: orange;
+    margin-bottom: 1rem;
+}
+
+.guide-step h3 {
+    margin-bottom: 1rem;
+}
+
+.guide-step p {
+    color: #555;
+    line-height: 1.6;
+}

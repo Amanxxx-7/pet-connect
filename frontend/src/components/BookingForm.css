@@ -1,0 +1,71 @@
+.booking-form-section {
+    padding: 4rem 5%;
+}
+
+.booking-form-section .container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.service-selection {
+    display: flex;
+    justify-content: space-around;
+    background-color: #f7f7f7;
+    padding: 1rem;
+}
+
+.service-option {
+    text-align: center;
+    padding: 1rem;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+}
+
+.service-option.active {
+    border-bottom: 3px solid orange;
+}
+
+.service-option img {
+    height: 50px;
+}
+
+.booking-form {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 2rem;
+}
+
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 0.5rem;
+    color: #555;
+}
+
+.form-group input {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.btn-submit {
+    padding: 12px 30px;
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    align-self: flex-end; /* Aligns button with bottom of input fields */
+}
